@@ -18,7 +18,7 @@
     "@types/pdf-parse": "^1.1.5",
     "cohere-ai": "^7.18.1",
     "groq-sdk": "^0.32.0",
-    "langchain": "^0.3.33",
+    "langchain": "^0.3.37",
     "lucide-react": "^0.542.0",
     "mammoth": "^1.10.0",
     "multer": "^2.0.2",
