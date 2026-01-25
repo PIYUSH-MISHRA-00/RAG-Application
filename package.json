@@ -20,7 +20,7 @@
     "groq-sdk": "^0.32.0",
     "langchain": "^0.3.33",
     "lucide-react": "^0.542.0",
-    "mammoth": "^1.10.0",
+    "mammoth": "^1.11.0",
     "multer": "^2.0.2",
     "next": "^15.5.2",
     "openai": "^5.19.1",
